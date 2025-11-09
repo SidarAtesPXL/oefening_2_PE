@@ -1,0 +1,48 @@
+
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+
+
+
+table {
+    border-collapse: separate;
+    margin: 30px auto;
+    width: 900px; /* vaste breedte naar keuze */
+    border-spacing: 19px;
+}
+
+/* (3) Dikke zwarte kader rond elke cel */
+th, td {
+    border: 3px solid black;
+    padding: 8px;
+}
+
+/* (4) Kleuren via nth-child – geen id/class */
+thead th {
+    background-color: rgb(200,200,200);
+    color: black;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgb(230,230,230);
+    color: black;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgb(100,100,100);
+    color: white;
+}
+
+/* Eerste kolom (jaar of icoon) donkerder */
+tbody th:first-child, thead th:first-child {
+    background-color: rgb(80,80,80);
+    color: white;
+}
+
+/* Rand bovenaan eerste rij extra accent */
+thead th {
+    font-weight: bold;
+}}
